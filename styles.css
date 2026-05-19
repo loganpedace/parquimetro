@@ -1,0 +1,94 @@
+/* CSS reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Estilo do cabeçalho */
+body {
+    background-color: #454545;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo das informações principais do site*/
+main {
+    background-color: #bdbdbd;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-top: -20px;
+}
+
+h2 {
+    font-size: medium;
+    margin: 0.5rem 0;
+}
+
+p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+}
+
+h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Estilo da Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+th, td {
+    padding: 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+
+th {
+    color: #000000;
+    font-weight: 600;
+}
+
+td:first-child {
+    white-space: nowrap;
+}
+
+/* Estilo dos botões e inputs*/
+input {
+    padding: 0.75rem;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+    margin-bottom: 0.75rem;
+}
+
+button {
+    padding: 0.75rem;
+    background-color: #333;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    width: 100%;
+    margin-bottom: 0.75rem;
+}
+
+button:hover {
+    background-color: #3e3e3e;
+}

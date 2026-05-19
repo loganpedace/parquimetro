@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<!-- Cabeçalho-->
+<body>
+    <main>
+        <h1>🚗Parquímetro Virtual</h1>
+        <h2>Insira um valor em real(R$) para calcular o tempo de permanência em nosso estacionamento!</h2>
+
+        <h3>Digite o valor desejado:</h3>
+        <input type="number" id="valor" placeholder="Ex: R$2,00">
+        <button onclick="calcular()">Calcular</button>
+
+        <p id="resultado">🕒Tempo:</p>
+        <p id="troco">💵Troco:</p>
+
+        <!-- Tabela de preços -->
+        <h3>Tabela de preços</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Valor</th>
+                    <th>Tempo de Permanência</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>R$1,00</td>
+                    <td>30 Minutos</td>
+                </tr>
+                <tr>
+                    <td>R$1,75</td>
+                    <td>60 Minutos</td>
+                </tr>
+                <tr>
+                    <td>R$3,00</td>
+                    <td>120 Minutos(Tempo máximo permitido)</td>
+                </tr>
+            </tbody>
+        </table>
+        <script src="scripts.js"></script>
+    </main>
+</body>
+</html>
